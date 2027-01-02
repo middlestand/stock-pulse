@@ -1,6 +1,6 @@
 {
-  "updated_at_jst": "2027/01/02 07:18:20 JST",
-  "horizon_range": "09:18 〜 10:18 (JST)",
+  "updated_at_jst": "2027/01/02 11:52:08 JST",
+  "horizon_range": "13:52 〜 14:52 (JST)",
   "stocks": {
     "USDJPY": {
       "key": "USDJPY",
@@ -8,15 +8,15 @@
       "code": "USD/JPY",
       "unit": "円",
       "price": 162.55,
-      "diff": 0.12,
-      "diff_pct": 0.08,
-      "prev_close": 162.43,
-      "open": 162.86,
-      "high": 162.86,
-      "low": 162.55,
+      "diff": -0.19,
+      "diff_pct": -0.11,
+      "prev_close": 162.74,
+      "open": 162.41,
+      "high": 162.88,
+      "low": 162.22,
       "range_low": 162.32,
-      "range_high": 162.97,
-      "score": 0,
+      "range_high": 162.78,
+      "score": -1,
       "signal": "様子見",
       "chart_prices": [
         162.55,
@@ -40,8 +40,8 @@
           "title": "上位足の地合い（日足・EMA）",
           "badge": "拮抗",
           "desc": "前日比と短期移動平均の方向が交錯しており、方向感を探る展開です。",
-          "metric": "+0.12 (+0.08%)",
-          "score": 0
+          "metric": "-0.19 (-0.11%)",
+          "score": -12
         },
         {
           "title": "15分足初動・RSI過熱判定",
@@ -65,12 +65,12 @@
       "code": "EUR/USD",
       "unit": "ドル",
       "price": 1.0544,
-      "diff": -0.0053,
-      "diff_pct": -0.5,
-      "prev_close": 1.0597,
-      "open": 1.0552,
-      "high": 1.0552,
-      "low": 1.0544,
+      "diff": -0.0085,
+      "diff_pct": -0.8,
+      "prev_close": 1.0629,
+      "open": 1.0597,
+      "high": 1.0608,
+      "low": 1.0551,
       "range_low": 1.0538,
       "range_high": 1.055,
       "score": -12,
@@ -97,7 +97,7 @@
           "title": "上位足の地合い（日足・EMA）",
           "badge": "売り優勢",
           "desc": "日足・1時間移動平均ともに下向き。上位足の売り圧力が優勢です。",
-          "metric": "-0.0053 (-0.50%)",
+          "metric": "-0.0085 (-0.80%)",
           "score": -100
         },
         {
@@ -122,15 +122,15 @@
       "code": "GBP/JPY",
       "unit": "円",
       "price": 206.3,
-      "diff": 0.01,
-      "diff_pct": 0.01,
-      "prev_close": 206.29,
-      "open": 206.3,
-      "high": 206.59,
-      "low": 206.3,
+      "diff": -0.87,
+      "diff_pct": -0.42,
+      "prev_close": 207.18,
+      "open": 206.26,
+      "high": 206.8,
+      "low": 205.76,
       "range_low": 206.02,
-      "range_high": 206.84,
-      "score": 0,
+      "range_high": 206.59,
+      "score": -2,
       "signal": "様子見",
       "chart_prices": [
         206.3,
@@ -152,10 +152,10 @@
       "reasons": [
         {
           "title": "上位足の地合い（日足・EMA）",
-          "badge": "拮抗",
-          "desc": "前日比と短期移動平均の方向が交錯しており、方向感を探る展開です。",
-          "metric": "+0.01 (+0.01%)",
-          "score": -1
+          "badge": "売り優勢",
+          "desc": "日足・1時間移動平均ともに下向き。上位足の売り圧力が優勢です。",
+          "metric": "-0.87 (-0.42%)",
+          "score": -26
         },
         {
           "title": "15分足初動・RSI過熱判定",
@@ -179,15 +179,15 @@
       "code": "AUD/JPY",
       "unit": "円",
       "price": 105.38,
-      "diff": 0.28,
-      "diff_pct": 0.26,
-      "prev_close": 105.11,
-      "open": 105.39,
-      "high": 105.54,
-      "low": 105.34,
+      "diff": -0.3,
+      "diff_pct": -0.29,
+      "prev_close": 105.69,
+      "open": 105.09,
+      "high": 105.75,
+      "low": 105.04,
       "range_low": 105.38,
       "range_high": 105.38,
-      "score": 11,
+      "score": -4,
       "signal": "様子見",
       "chart_prices": [
         105.39,
@@ -209,10 +209,10 @@
       "reasons": [
         {
           "title": "上位足の地合い（日足・EMA）",
-          "badge": "買い優勢",
-          "desc": "日足・1時間移動平均ともに上向き。上位足のトレンドが買いを支えています。",
-          "metric": "+0.28 (+0.26%)",
-          "score": 100
+          "badge": "売り優勢",
+          "desc": "日足・1時間移動平均ともに下向き。上位足の売り圧力が優勢です。",
+          "metric": "-0.30 (-0.29%)",
+          "score": -100
         },
         {
           "title": "15分足初動・RSI過熱判定",
@@ -224,7 +224,7 @@
         {
           "title": "米金利・ドル・株の連動性",
           "badge": "休場中",
-          "desc": "2要素が同方向へ一致。【週末休場中】",
+          "desc": "指標間で方向が割れているため慎重判定。【週末休場中】",
           "metric": "米株+0.00% / 米金利-0.008%",
           "score": -4
         }
